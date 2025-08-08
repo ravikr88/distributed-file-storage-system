@@ -1,0 +1,6 @@
+bin/
+
+# Ignore specific _network folders
+:3300_network
+:5500_network
+:7700_network
